@@ -28,3 +28,9 @@ Special boxes (start with `:::name`, end with `:::` on its own line):
 | `:::pullquote` | Large quote in the text |
 
 The words after the block name are its label, so `:::tip Din's shortcut` shows "Din's shortcut".
+
+## Who publishes
+
+Posts are written in the Journal Desk (https://claude.ai/artifact/1wwqxTEoSfLfP4m4nSSXSM). When a post is finished, press **Send for review** there; that marks it **Ready**. Sammi reviews every Ready post and is the only one who publishes to the live site. If she wants changes, the post goes back to Draft with her notes shown at the top of the post in the Desk.
+
+The full review and publishing steps for Claude are in `AGENTS.md` under "Journal publishing".
