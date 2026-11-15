@@ -67,7 +67,7 @@ ${hasQuote ? `              <template class="story-quote">${paragraphs(result.qu
 function inject(file, cards) {
   const path = join(root, file);
   const html = readFileSync(path, "utf8");
-  const pattern = /(<!-- results:start -->\n)[\s\S]*?(\s*<!-- results:end -->)/;
+  const pattern = /(<!-- results:start -->\n)[\s\S]*?(<!-- results:end -->)/;
   if (!pattern.test(html)) {
     throw new Error(`${file} is missing the <!-- results:start --> / <!-- results:end --> markers`);
   }

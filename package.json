@@ -4,11 +4,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node tools/render-results.mjs && node tools/build-static.mjs"
+    "build": "node tools/render-results.mjs && node tools/render-posts.mjs && node tools/build-static.mjs",
+    "build:drafts": "DRAFTS=1 npm run build"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
+    "marked": "^12.0.2",
     "resend": "^6.9.0"
-  },
-  "devDependencies": {}
+  }
 }
