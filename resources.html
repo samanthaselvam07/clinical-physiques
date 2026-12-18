@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Free Physique Education Resources | Clinical Physiques</title>
-    <meta name="description" content="Free and paid education on training, nutrition, body recomposition and progress review from the Clinical Physiques coaches.">
+    <meta name="description" content="Free guides and checklists on training, nutrition, body recomposition and progress review from the Clinical Physiques coaches.">
     <link rel="canonical" href="https://clinicalphysiques.com/resources.html">
     <meta name="theme-color" content="#f6f2eb">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Clinical Physiques">
     <meta property="og:title" content="Free Physique Education Resources | Clinical Physiques">
-    <meta property="og:description" content="Free and paid education on training, nutrition, body recomposition and progress review from the Clinical Physiques coaches.">
+    <meta property="og:description" content="Free guides and checklists on training, nutrition, body recomposition and progress review from the Clinical Physiques coaches.">
     <meta property="og:url" content="https://clinicalphysiques.com/resources.html">
     <meta property="og:image" content="https://clinicalphysiques.com/assets/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -38,7 +38,6 @@
             <li><a href="results.html">Results</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="resources.html" aria-current="page">Resources</a></li>
-            <li><a href="blog.html">Journal</a></li>
             <li class="nav-cta"><a class="button" href="https://app.completecoach.fit/forms/respond/cmvr4w0t1000408l3wa9e3xii" target="_blank" rel="noopener">Apply for Coaching</a></li>
           </ul>
         </nav>
@@ -57,9 +56,9 @@
         <div class="container">
           <p class="eyebrow">Educational resources</p>
           <h1 id="resources-title">Understand your physique, not just your plan.</h1>
-          <p class="lede">Practical guides, checklists and workshops built from the same principles we coach with. Join the list and we will send each one as it is released.</p>
+          <p class="lede">Practical guides and checklists built from the same principles we coach with. Choose one, tell us where to send it and download it straight away.</p>
           <div class="button-row" style="margin-top:32px">
-            <a class="button" href="#resource-access">Join the Resource List</a>
+            <a class="button" href="#library-title">Browse the Resources</a>
           </div>
         </div>
       </section>
@@ -67,37 +66,10 @@
       <section class="section" style="padding-top:0" aria-labelledby="library-title">
         <div class="container">
           <h2 id="library-title" class="visually-hidden">Resource library</h2>
-          <div class="card-grid">
-            <article class="card reveal">
-              <div class="card-meta"><span class="pill pill-accent">Free</span><span class="pill">Coming soon</span></div>
-              <h3>Body Recomposition Foundations</h3>
-              <p>A practical starting point for understanding training, nutrition, recovery and the standards that create sustainable progress.</p>
-              <ul class="check-list">
-                <li>Training and nutrition priorities</li>
-                <li>Weekly review prompts</li>
-                <li>Consistency and minimum standards</li>
-              </ul>
-            </article>
-            <article class="card reveal">
-              <div class="card-meta"><span class="pill pill-accent">Free</span><span class="pill">Coming soon</span></div>
-              <h3>Progress Review Checklist</h3>
-              <p>A calmer way to interpret scale weight, photos, biofeedback, performance and lifestyle context without overreacting.</p>
-              <ul class="check-list">
-                <li>Data-first review structure</li>
-                <li>Photo and measurement context</li>
-                <li>Adjustment decision rules</li>
-              </ul>
-            </article>
-            <article class="card card-dark reveal">
-              <div class="card-meta"><span class="pill pill-accent">Paid</span><span class="pill">In development</span></div>
-              <h3>Physique Education Workshops</h3>
-              <p>Deeper education on the science and practical application behind physique development.</p>
-              <ul class="check-list">
-                <li>Nutrition and supplementation seminars</li>
-                <li>Training technique and execution workshops</li>
-                <li>Templates, worksheets and replay access</li>
-              </ul>
-            </article>
+          <div class="card-grid resource-grid">
+<!-- resources:start -->
+            <p class="resource-empty">New guides are on the way. Join the list below and we will send each one as it is released.</p>
+<!-- resources:end -->
           </div>
         </div>
       </section>
@@ -115,17 +87,25 @@
         <div class="container">
           <div class="form-layout">
             <div class="section-head reveal">
-              <p class="eyebrow">Get notified first</p>
-              <h2 id="access-title">Join the resource list.</h2>
-              <p>Be first to receive new guides and workshop releases.</p>
+              <p class="eyebrow">Free download</p>
+              <h2 id="access-title">Get your free PDF.</h2>
+              <p>Tell us where to send it. Your download starts here straight away, and we email you the link so you can find it later.</p>
               <ul class="form-aside">
-                <li>Free guides delivered straight to your inbox</li>
-                <li>Early access to paid workshops</li>
+                <li>Download straight away, no waiting</li>
+                <li>New guides and early workshop access</li>
                 <li>No spam. Unsubscribe any time.</li>
               </ul>
             </div>
 
-            <form class="lead-form form-card reveal" action="/api/resource" method="post" novalidate>
+            <form class="lead-form form-card reveal" action="/api/resource" method="post" novalidate data-resource-form>
+              <div class="field">
+                <label for="resource-choice">Resource</label>
+                <select id="resource-choice" name="resource" required>
+<!-- resource-options:start -->
+<!-- resource-options:end -->
+                </select>
+              </div>
+
               <div class="form-row">
                 <div class="field">
                   <label for="resource-first-name">First name</label>
@@ -138,9 +118,9 @@
               </div>
 
               <fieldset class="field">
-                <legend>I am interested in</legend>
+                <legend>Also keep me posted about</legend>
                 <div class="choice-group">
-                  <label class="choice"><input type="radio" name="interest" value="free-downloads" required><span>Free guides</span></label>
+                  <label class="choice"><input type="radio" name="interest" value="free-downloads" required><span>New guides</span></label>
                   <label class="choice"><input type="radio" name="interest" value="paid-education"><span>Workshops</span></label>
                   <label class="choice"><input type="radio" name="interest" value="both" checked><span>Both</span></label>
                 </div>
@@ -151,7 +131,7 @@
                 <input id="resource-company" type="text" name="company" tabindex="-1" autocomplete="off">
               </div>
 
-              <button class="button" type="submit">Join the Resource List</button>
+              <button class="button" type="submit">Send Me the PDF</button>
               <p class="form-status" data-form-status role="status" aria-live="polite"></p>
               <p class="microcopy">We will email you educational updates from Clinical Physiques. See our <a href="privacy.html">privacy policy</a>.</p>
             </form>
@@ -177,13 +157,7 @@
               <li><a href="results.html">Client results</a></li>
               <li><a href="https://app.completecoach.fit/forms/respond/cmvr4w0t1000408l3wa9e3xii" target="_blank" rel="noopener">Apply</a></li>
               <li><a href="about.html">About the coaches</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h2>Learn</h2>
-            <ul>
-              <li><a href="resources.html">Resources</a></li>
-              <li><a href="blog.html">Journal</a></li>
+              <li><a href="resources.html">Free resources</a></li>
             </ul>
           </div>
           <div class="footer-col">

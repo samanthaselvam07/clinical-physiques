@@ -83,6 +83,8 @@ document.querySelectorAll(".lead-form").forEach((form) => {
     };
     const interest = String(formData.get("interest") || "").trim();
     if (interest) payload.interest = interest;
+    const resource = String(formData.get("resource") || "").trim();
+    if (resource) payload.resource = resource;
 
     const endpoint = form.getAttribute("action") || "/api/resource";
 
@@ -107,12 +109,35 @@ document.querySelectorAll(".lead-form").forEach((form) => {
       status.textContent = result.message || "Thank you. Please check your inbox.";
       status.dataset.state = "success";
       submitButton.textContent = "Done";
+      if (result.downloadUrl && /^https?:\/\//.test(result.downloadUrl)) {
+        const link = document.createElement("a");
+        link.className = "button resource-download";
+        link.href = result.downloadUrl;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = `Download ${result.downloadTitle || "the PDF"}`;
+        status.append(document.createElement("br"), link);
+        link.focus({ preventScroll: true });
+        // Let them grab another resource without reloading
+        submitButton.disabled = false;
+        submitButton.textContent = defaultButtonText;
+      }
     } catch (error) {
       status.textContent = error.message;
       status.dataset.state = "error";
       submitButton.disabled = false;
       submitButton.textContent = defaultButtonText;
     }
+  });
+});
+
+/* ---------- Resources: "Get the free PDF" picks that resource in the form ---------- */
+document.querySelectorAll("[data-resource]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const select = document.getElementById("resource-choice");
+    if (!select) return;
+    select.value = button.dataset.resource;
+    window.setTimeout(() => document.getElementById("resource-first-name")?.focus({ preventScroll: true }), 400);
   });
 });
 

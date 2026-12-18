@@ -3206,3 +3206,22 @@ fieldset.field {
     flex-direction: column;
   }
 }
+
+/* ---------- Resources: PDF cards and download ---------- */
+.resource-card .check-list {
+  margin-bottom: 28px;
+}
+
+.resource-card .resource-get {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.resource-empty {
+  grid-column: 1 / -1;
+  color: var(--text-muted);
+}
+
+.form-status .resource-download {
+  margin-top: 14px;
+}
