@@ -1,4 +1,4 @@
 {
-  "_howTo": "Free PDF resources shown on resources.html. Each PDF lives at assets/resources/<slug>.pdf. Only status \"published\" appears on the live site (DRAFTS=1 previews the rest locally). Resources are written in the Journal Desk and published by Sammi only: see AGENTS.md.",
+  "_howTo": "Free PDF resources shown on resources.html. Each PDF lives at assets/resources/<slug>.pdf. Only status \"published\" appears on the live site (DRAFTS=1 previews the rest locally). Resources are written in a Journal Desk (Sammi's or Din's) and published by Sammi or Din: see AGENTS.md.",
   "resources": []
 }
