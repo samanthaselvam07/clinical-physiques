@@ -120,6 +120,7 @@ export default async function handler(req, res) {
   const resend = new Resend(resendApiKey);
   const guideUrl = `${getBaseUrl(req)}${leadMagnetPath}`;
   const fromEmail = process.env.RESEND_FROM_EMAIL || "Clinical Physiques <hello@clinicalphysiques.com>";
+  const replyToEmail = process.env.RESEND_REPLY_TO_EMAIL || "clinicalphysiques@gmail.com";
 
   try {
     await ensureLeadsTable(sql);
@@ -159,6 +160,7 @@ export default async function handler(req, res) {
 
     const emailResponse = await resend.emails.send({
       from: fromEmail,
+      replyTo: replyToEmail,
       to: email,
       subject: "Your Body Recomposition Blueprint",
       html: buildEmailHtml(firstName, guideUrl),
