@@ -291,7 +291,7 @@ ${renderBody(post.body, post.file)}
             <div>
               <p class="eyebrow">Work with us</p>
               <h2 id="post-cta-title">Want a plan built around your body and your life?</h2>
-              <p>Apply for online or hybrid mentorship and we will help you choose the right fit.</p>
+              <p>Apply for online mentorship. We review every application personally.</p>
             </div>
             <div class="button-row">
               <a class="button" href="${APPLY}" target="_blank" rel="noopener">Apply for Coaching<span class="visually-hidden"> (opens in a new tab)</span></a>
